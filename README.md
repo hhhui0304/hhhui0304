@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👋 Hello!<br><br>I'm a Computer Science student exploring frontend development and creative technology. I enjoy bringing ideas to life through code and thoughtful interface design.<br><br>- 🎨 Interested in Frontend Development, UI/UX, and Creative Technology<br>- 🚀 Currently building personal projects and growing my portfolio<br>- 🌱 Currently learning HTML, CSS, JavaScript, and modern frontend development<br>- 🤝 Open to collaborating on creative web projects<br>- 💬 Always happy to chat about frontend, design, or anything I'm currently building
+## 👋 Hello!<br><br>- 🎨 Interested in Frontend Development, UI/UX, and Creative Technology<br>- 🚀 Currently building personal projects and growing my portfolio<br>- 🌱 Currently learning HTML, CSS, JavaScript, and modern frontend development<br>- 🤝 Open to collaborating on creative web projects<br>- 💬 Always happy to chat about frontend, design, or anything I'm currently building
 
 
 # 💻 Tech Stack:
